@@ -1,0 +1,18 @@
+PASS: template login
+PASS: template registration
+PASS: template overview
+PASS: template account
+PASS: template deposit
+PASS: template withdraw
+PASS: template transfer
+PASS: template history
+PASS: template statement
+PASS: template security
+PASS: template about
+PASS: template admin overview
+PASS: template admin customers
+PASS: template admin audit
+PASS: template admin locked
+PASS: template admin reports
+PASS: template admin about
+All view templates rendered without runtime exceptions (DOM stubs, not visual browser testing).

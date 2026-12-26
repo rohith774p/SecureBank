@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java", "name": "SecureBank Web (Demo)", "request": "launch",
+      "mainClass": "securebank.web.WebMain", "args": "--demo", "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "type": "java", "name": "SecureBank Console (Demo)", "request": "launch",
+      "mainClass": "securebank.Main", "args": "--demo", "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}

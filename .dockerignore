@@ -1,0 +1,17 @@
+.git
+.github
+build
+target
+dist
+data
+docs
+database
+scripts
+.env
+.env.*
+*.log
+*.ser
+*.class
+*.zip
+*.jks
+*.p12

@@ -1,0 +1,13 @@
+/target/
+/build/
+/data/
+/dist/*.jar
+*.class
+*.log
+*.ser
+.env
+.env.*
+*.jks
+*.p12
+.idea/
+.DS_Store

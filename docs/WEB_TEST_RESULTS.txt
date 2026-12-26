@@ -1,0 +1,21 @@
+SecureBank Web | DEMO (in-memory; simulated funds)
+Open http://127.0.0.1:41047 in your browser. Press Ctrl+C to stop.
+PASS: server serves HTML, CSS, JS
+PASS: anonymous access and cross-origin/missing-header POST rejected
+PASS: customer session cookie and account dashboard
+PASS: customer cannot access admin endpoints
+PASS: deposit
+PASS: invalid and insufficient amounts rejected
+PASS: withdrawal
+PASS: atomic transfer updates both accounts
+PASS: transfer ledger references match
+PASS: self and unknown recipient rejected
+PASS: authorized statement download
+PASS: logout invalidates session
+PASS: five-failure lockout
+PASS: admin sees masked accounts and lockout
+PASS: audit includes rejection and lockout
+PASS: admin unlock restores customer login
+PASS: serialized summary download
+PASS: registration, zero opening balance and JSON escaping
+All HTTP integration checks passed.

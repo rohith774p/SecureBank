@@ -1,0 +1,27 @@
+name: Verify SecureBank
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Compile, run Java tests and build JAR
+        run: bash scripts/build-demo.sh
+      - name: Check local web API
+        run: python3 scripts/test-web.py
+      - name: Check isolated cloud demo API
+        run: python3 scripts/test-cloud.py
+      - name: Check frontend code and view templates
+        run: |
+          node --check src/main/resources/web/app.js
+          node scripts/test-views.js
+      - name: Validate container image build
+        run: docker build -t securebank-demo:ci .

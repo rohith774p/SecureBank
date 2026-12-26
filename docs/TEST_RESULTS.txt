@@ -1,0 +1,42 @@
+PASS: random salts and password verification
+PASS: second administrator bootstrap denied
+PASS: unique account numbers
+PASS: duplicate normalized username
+PASS: customer credentials not accepted by admin login
+PASS: SQL-like username rejected
+PASS: opening balance zero
+PASS: deposit
+PASS: withdraw
+PASS: negative amount
+PASS: zero amount
+PASS: sub-paise amount
+PASS: scientific amount input
+PASS: savings minimum balance
+PASS: current insufficient balance
+PASS: debit and credit atomic transfer
+PASS: paired ledger rows share transfer reference, unique IDs
+PASS: self-transfer
+PASS: unknown recipient
+PASS: failed moves leave balances unchanged
+PASS: recipient overflow rolls back debit after update
+PASS: rollback preserves both balances and source ledger
+PASS: transaction comparator sort
+PASS: customer cannot use admin operations
+PASS: administrator cannot deposit
+PASS: admin account masking
+PASS: failed login 1
+PASS: failed login 2
+PASS: failed login 3
+PASS: failed login 4
+PASS: failed login 5
+PASS: locked customer cannot log in with valid password
+PASS: admin unlock
+PASS: logged-out session blocked
+PASS: concurrent opposing transfers preserve balances
+PASS: current can withdraw to zero
+PASS: CSV statement has header and all customer ledger rows
+PASS: serialized aggregate file
+PASS: audit logs rejection, lock and successes without plaintext password
+PASS: database/repository audit readable by admin
+
+ALL 40 CHECKS PASSED (memory)

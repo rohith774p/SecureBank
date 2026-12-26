@@ -1,0 +1,22 @@
+SecureBank public demo: https://securebank-test.onrender.com | listening on 41169
+PASS: health check does not allocate visitor workspace
+PASS: static assets and health do not allocate workspaces
+PASS: canonical host, same-origin initialization and workspace required
+PASS: separate workspace cookies and public security headers
+PASS: separate authenticated sessions
+PASS: balances isolated between browsers
+PASS: real Java transfer works within one workspace
+PASS: cloud CSRF controls reject invalid origins and missing header
+PASS: cross-workspace session rejected
+PASS: authorized CSV exports without disk
+PASS: logout invalidates session
+PASS: account lockout isolated to the active workspace
+PASS: admin sees only own workspace and masked numbers
+PASS: admin serialization is an in-memory download
+PASS: registration works within one workspace
+PASS: new account not visible to a different workspace
+PASS: reset clears both cookies and invalidates old workspace
+PASS: reset restores original simulated balance
+PASS: per-workspace rate limit returns 429
+PASS: other visitor remains available
+All cloud-demo proxy integration checks passed.
