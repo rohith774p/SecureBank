@@ -14,7 +14,13 @@ It supports customer and admin accounts, simulated money transfers, transaction 
 **[Run locally](#run-it-yourself) · [How it works](#how-it-works) · [Security](#security) · [Deployment guide](docs/DEPLOYMENT.md)**
 
 > This is an educational project using fictional accounts and simulated funds. The public demo is ready to deploy, but its live URL has not been published yet. 
-<!-- Once your Render deployment is verified, replace the status above with: **[Try the live demo](https://YOUR-ACTUAL-RENDER-URL)** -->
+
+ ## Live Demo
+
+[Try SecureBank](https://securebank-demo.onrender.com)
+
+This is an interactive banking simulation hosted on Render.
+The demo uses temporary data and does not process real money.
 
 ## What you can do
 
